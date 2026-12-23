@@ -50,7 +50,7 @@ Interactive Power BI report: (link to be added once published). The page plan an
 |---|---|---|
 | Monthly applications, determinations, processing times, enrollment and call-center figures by state | CMS, State Medicaid and CHIP Applications, Eligibility Determinations, and Enrollment Data (Performance Indicator data), November 2026 release | The official monthly report every state sends to CMS |
 | Processing times for all 50 states and DC, August 2025 to July 2026 | Same dataset, summed by the CMS API | National benchmark for the neighbors |
-| State population, July 1, 2023 and 2025 | Census Bureau Vintage 2025 estimates, via Maryland Department of Planning Table 1A | Per-resident rates |
+| State population, July 1, 2023 and 2025 | Census Bureau Vintage 2025 state estimates (NST-EST2025-ALLDATA), checked against the Maryland Department of Planning Table 1A | Per-resident rates |
 
 Full links, the download date and how every figure was checked are in [docs/sources.md](docs/sources.md).
 

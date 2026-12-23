@@ -18,9 +18,10 @@ All data was downloaded on December 23, 2026. Every figure in `data/raw/` came s
   - `data/raw/pi_footnotes.csv`: the CMS footnotes attached to these states' figures, shortened to date ranges.
 
 ## Population
-- U.S. Census Bureau, Vintage 2025 state population estimates (July 1, 2023 and July 1, 2025), released January 2026, as republished by the Maryland Department of Planning, Table 1A:
+- U.S. Census Bureau, Vintage 2025 state population estimates (July 1, 2023 and July 1, 2025), file NST-EST2025-ALLDATA.csv (columns POPESTIMATE2023 and POPESTIMATE2025), posted January 27, 2026:
+  https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv
+- Same figures as republished by the Maryland Department of Planning, Table 1A (credits the Census Bureau Population Division, January 2026):
   https://planning.maryland.gov/MSDC/Documents/pop_estimate/estimates-post2010/table1A.pdf
-- The Census Bureau's own site (census.gov) refused automated access, so the Maryland Department of Planning copy was used. It credits the Census Bureau Population Division, January 2026.
 
 ## How the data was checked
 1. **Totals check against CMS.** After copying the 301 monthly rows, a second API query asked CMS to add up 15 columns for each state. All 105 state totals matched the copied file exactly.
@@ -29,9 +30,9 @@ All data was downloaded on December 23, 2026. Every figure in `data/raw/` came s
    - Total determinations = Medicaid + CHIP determinations on every row.
    - State-level applications = agency applications + marketplace applications on every row.
    - The all-states file matches the monthly file for the seven states both cover.
-3. **Population:** Delaware, DC and Maryland were checked by eye against the PDF. New Jersey, Pennsylvania, Virginia and West Virginia were read from the PDF's text.
+3. **Population (checked December 23, 2026):** all 14 figures (7 states x 2 years) were read from the Census Bureau's own file and checked by eye against the Maryland Department of Planning table. Both sources agree with `data/raw/population.csv` for every figure, so nothing changed.
 
 ## Checklist before publishing
 - [ ] Download the full CSV above, filter to the seven states and `final_report = Y`, and spot-check two months against `data/raw/pi_monthly_neighbors.csv` (suggest Maryland December 2025 and Virginia July 2026).
-- [ ] Open the Census Bureau's own NST-EST2025-POP table and confirm the seven July 1, 2025 populations in `data/raw/population.csv`.
+- [x] Confirm the seven state populations against the Census Bureau's own file (done December 23, 2026, all match).
 - [ ] If CMS has released newer months, either note the release you used or rerun with the new file.
