@@ -1,0 +1,302 @@
+state,state_name,reporting_period,month_start,month_of_year,season,new_applications,sbm_applications,total_state_applications,total_determinations,total_enrollment,medicaid_enrollment,chip_enrollment,child_enrollment,adult_medicaid_enrollment,enrollment_per_1000,processed_total,share_within_7d,share_over_30d,share_over_45d,processed_per_application,call_volume,call_wait_minutes,call_abandon_rate,cms_footnotes
+DC,District of Columbia,202301,2023-01-01,1,Nov-Jan,1278,0,1278,0,293970,277407,16563,101184,,423.8,1014,0.387,0.23,0.159,0.79,,,,
+DC,District of Columbia,202302,2023-02-01,2,Feb-Oct,918,0,918,0,295152,278637,16515,101477,,425.5,995,0.258,0.325,0.243,1.08,,,,
+DC,District of Columbia,202303,2023-03-01,3,Feb-Oct,1124,0,1124,0,296412,280143,16269,101791,,427.3,1074,0.195,0.463,0.312,0.96,50453,1.0,0.03,
+DC,District of Columbia,202304,2023-04-01,4,Feb-Oct,860,0,860,0,297053,281048,16005,101861,,428.2,771,0.21,0.406,0.208,0.9,40481,1.0,0.04,
+DC,District of Columbia,202305,2023-05-01,5,Feb-Oct,1050,0,1050,0,297395,281409,15986,101870,,428.7,889,0.386,0.291,0.132,0.85,44088,1.0,0.05,
+DC,District of Columbia,202306,2023-06-01,6,Feb-Oct,1135,0,1135,0,295185,279024,16161,101030,,425.6,1192,0.36,0.419,0.206,1.05,43568,1.0,0.05,
+DC,District of Columbia,202307,2023-07-01,7,Feb-Oct,1362,0,1362,0,292976,276833,16143,100451,,422.4,1078,0.292,0.407,0.15,0.79,45531,1.0,0.04,
+DC,District of Columbia,202308,2023-08-01,8,Feb-Oct,1294,0,1294,0,290845,274300,16545,102115,,419.3,1388,0.335,0.471,0.125,1.07,53711,1.0,0.04,
+DC,District of Columbia,202309,2023-09-01,9,Feb-Oct,978,0,978,0,286831,270174,16657,102048,,413.5,1093,0.298,0.421,0.23,1.12,52328,1.0,0.04,
+DC,District of Columbia,202310,2023-10-01,10,Feb-Oct,965,0,965,0,285518,268724,16794,101744,,411.6,1252,0.34,0.45,0.383,1.3,60608,3.0,0.11,
+DC,District of Columbia,202311,2023-11-01,11,Nov-Jan,994,0,994,0,281192,264317,16875,101419,,405.4,1362,0.376,0.512,0.423,1.37,60590,3.0,0.08,
+DC,District of Columbia,202312,2023-12-01,12,Nov-Jan,1025,0,1025,0,277511,260487,17024,101136,,400.1,1286,0.442,0.392,0.298,1.25,64214,3.0,0.24,
+DC,District of Columbia,202401,2024-01-01,1,Nov-Jan,1412,0,1412,0,276959,259774,17185,101616,,399.3,1590,0.463,0.38,0.292,1.13,63363,8.0,0.24,
+DC,District of Columbia,202402,2024-02-01,2,Feb-Oct,1050,0,1050,0,269060,252976,16084,93454,,387.9,1587,0.336,0.518,0.437,1.51,50866,2.0,0.06,
+DC,District of Columbia,202403,2024-03-01,3,Feb-Oct,1163,0,1163,0,268229,251780,16449,94123,,386.7,2372,0.29,0.558,0.47,2.04,47896,1.0,0.03,
+DC,District of Columbia,202404,2024-04-01,4,Feb-Oct,1056,0,1056,0,268215,251593,16622,95007,,386.7,2060,0.337,0.514,0.467,1.95,48606,1.0,0.02,
+DC,District of Columbia,202405,2024-05-01,5,Feb-Oct,1237,0,1237,0,265658,248639,17019,94849,,383.0,2186,0.394,0.443,0.299,1.77,46555,0.0,0.02,
+DC,District of Columbia,202406,2024-06-01,6,Feb-Oct,1241,0,1241,0,262528,245169,17359,95232,,378.5,2117,0.39,0.33,0.163,1.71,35526,0.0,0.01,
+DC,District of Columbia,202407,2024-07-01,7,Feb-Oct,1480,0,1480,0,260958,243420,17538,95635,165323,376.2,2099,0.434,0.209,0.159,1.42,41011,1.0,0.02,
+DC,District of Columbia,202408,2024-08-01,8,Feb-Oct,1563,0,1563,0,258851,241329,17522,95725,163126,373.2,2167,0.435,0.206,0.132,1.39,38946,0.0,0.02,
+DC,District of Columbia,202409,2024-09-01,9,Feb-Oct,1351,0,1351,0,257197,239793,17404,95569,161628,370.8,1830,0.456,0.22,0.144,1.35,38857,0.0,0.01,
+DC,District of Columbia,202410,2024-10-01,10,Feb-Oct,1500,0,1500,0,258527,241089,17438,96001,162526,372.7,1966,0.456,0.224,0.143,1.31,43414,0.0,0.02,
+DC,District of Columbia,202411,2024-11-01,11,Nov-Jan,1359,0,1359,0,258632,241125,17507,96164,162468,372.9,1848,0.612,0.185,0.116,1.36,36061,0.0,0.02,
+DC,District of Columbia,202412,2024-12-01,12,Nov-Jan,1528,0,1528,0,260045,242560,17485,96406,163639,374.9,1869,0.627,0.18,0.116,1.22,39765,0.0,0.02,
+DC,District of Columbia,202501,2025-01-01,1,Nov-Jan,1737,0,1737,0,259022,241590,17432,96594,162428,373.4,2121,0.652,0.165,0.121,1.22,40248,0.0,0.02,
+DC,District of Columbia,202502,2025-02-01,2,Feb-Oct,1416,0,1416,0,260125,242721,17404,96545,163580,375.0,1719,0.671,0.108,0.08,1.21,32197,0.0,0.01,
+DC,District of Columbia,202503,2025-03-01,3,Feb-Oct,1718,0,1718,0,261474,243989,17485,96746,164728,377.0,2016,0.692,0.125,0.084,1.17,33017,0.0,0.01,
+DC,District of Columbia,202504,2025-04-01,4,Feb-Oct,1462,0,1462,0,261668,244138,17530,97162,164506,377.2,1933,0.635,0.173,0.121,1.32,32540,0.0,0.01,
+DC,District of Columbia,202505,2025-05-01,5,Feb-Oct,1364,0,1364,0,260734,243211,17523,96850,163884,375.9,1544,0.58,0.146,0.098,1.13,32328,0.0,0.01,
+DC,District of Columbia,202506,2025-06-01,6,Feb-Oct,1172,0,1172,0,260002,242480,17522,96703,163299,374.8,1431,0.547,0.173,0.117,1.22,32438,0.0,0.02,
+DC,District of Columbia,202507,2025-07-01,7,Feb-Oct,1359,0,1359,0,259767,242427,17340,96458,163309,374.5,1536,0.549,0.29,0.144,1.13,38382,0.0,0.02,
+DC,District of Columbia,202508,2025-08-01,8,Feb-Oct,1213,0,1213,0,258668,241742,16926,95802,162866,372.9,1420,0.572,0.29,0.197,1.17,37269,0.0,0.02,
+DC,District of Columbia,202509,2025-09-01,9,Feb-Oct,1263,0,1263,0,258880,242408,16472,95682,163198,373.2,1503,0.55,0.317,0.249,1.19,43218,0.0,0.03,
+DC,District of Columbia,202510,2025-10-01,10,Feb-Oct,1173,0,1173,0,259301,242920,16381,95532,163769,373.8,1413,0.508,0.35,0.275,1.2,39554,0.0,0.02,
+DC,District of Columbia,202511,2025-11-01,11,Nov-Jan,929,0,929,0,258617,242274,16343,95233,163384,372.8,1078,0.519,0.362,0.299,1.16,29528,0.0,0.01,
+DC,District of Columbia,202512,2025-12-01,12,Nov-Jan,1009,0,1009,0,258572,242180,16392,94886,163686,372.8,1131,0.47,0.372,0.286,1.12,41352,0.0,0.02,
+DC,District of Columbia,202601,2026-01-01,1,Nov-Jan,1080,0,1080,0,239432,223134,16298,94087,145345,345.2,1136,0.515,0.341,0.282,1.05,45005,1.0,0.04,
+DC,District of Columbia,202602,2026-02-01,2,Feb-Oct,918,0,918,0,241274,224994,16280,94653,146621,347.8,1077,0.526,0.314,0.248,1.17,39728,0.0,0.01,
+DC,District of Columbia,202603,2026-03-01,3,Feb-Oct,1024,0,1024,0,241283,225306,15977,94015,147268,347.8,1242,0.538,0.25,0.19,1.21,45682,0.0,0.01,
+DC,District of Columbia,202604,2026-04-01,4,Feb-Oct,1049,0,1049,0,240522,224714,15808,93496,147026,346.8,1273,0.584,0.262,0.206,1.21,42898,0.0,0.01,
+DC,District of Columbia,202605,2026-05-01,5,Feb-Oct,985,0,985,0,240000,224269,15731,93138,146862,346.0,1071,0.565,0.273,0.204,1.09,38823,0.0,0.01,
+DC,District of Columbia,202606,2026-06-01,6,Feb-Oct,964,0,964,0,239802,223956,15846,93355,146447,345.7,1114,0.465,0.329,0.225,1.16,39502,0.0,0.01,
+DC,District of Columbia,202607,2026-07-01,7,Feb-Oct,1011,0,1011,0,239844,223947,15897,93165,146679,345.8,1271,0.411,0.329,0.264,1.26,45356,1.0,0.03,
+DE,Delaware,202301,2023-01-01,1,Nov-Jan,4410,0,4410,2489,303192,296497,6695,123976,,286.0,1862,0.25,0.207,0.0,0.42,,,,
+DE,Delaware,202302,2023-02-01,2,Feb-Oct,2906,0,2906,2329,305292,298567,6725,124474,,288.0,1702,0.673,0.146,0.0,0.59,,,,
+DE,Delaware,202303,2023-03-01,3,Feb-Oct,3412,0,3412,2857,306822,300281,6541,124893,,289.5,1641,0.758,0.174,0.0,0.48,35516,2.0,0.134,
+DE,Delaware,202304,2023-04-01,4,Feb-Oct,2992,0,2992,2637,308105,301739,6366,125156,,290.7,1419,0.748,0.184,0.0,0.47,30369,1.0,0.143,
+DE,Delaware,202305,2023-05-01,5,Feb-Oct,3257,0,3257,2712,309636,303471,6165,125543,,292.1,1548,0.776,0.16,0.0,0.48,30567,1.0,0.095,
+DE,Delaware,202306,2023-06-01,6,Feb-Oct,3340,0,3340,2901,309753,303184,6569,125561,,292.2,1356,0.731,0.181,0.0,0.41,36380,1.0,0.129,
+DE,Delaware,202307,2023-07-01,7,Feb-Oct,3306,0,3306,3330,310479,303470,7009,124915,,292.9,1585,0.76,0.163,0.0,0.48,35306,1.0,0.112,
+DE,Delaware,202308,2023-08-01,8,Feb-Oct,4363,0,4363,3823,303388,295629,7759,122563,,286.2,1653,0.742,0.146,0.0,0.38,44805,1.0,0.132,
+DE,Delaware,202309,2023-09-01,9,Feb-Oct,3958,0,3958,4390,297267,288772,8495,120738,,280.5,1693,0.752,0.157,0.0,0.43,46578,1.0,0.198,
+DE,Delaware,202310,2023-10-01,10,Feb-Oct,4063,0,4063,5053,296149,286856,9293,120701,,279.4,2041,0.759,0.139,0.0,0.5,42130,1.0,0.15,
+DE,Delaware,202311,2023-11-01,11,Nov-Jan,7150,0,7150,5201,292466,282276,10190,120166,,275.9,1780,0.76,0.166,0.0,0.25,42043,1.0,0.194,
+DE,Delaware,202312,2023-12-01,12,Nov-Jan,7263,0,7263,4353,289484,278802,10682,119758,,273.1,1859,0.686,0.14,0.0,0.26,40233,1.0,0.193,
+DE,Delaware,202401,2024-01-01,1,Nov-Jan,6269,0,6269,4655,280711,269299,11412,117715,,264.8,2368,0.611,0.221,0.0,0.38,37058,1.0,0.254,
+DE,Delaware,202402,2024-02-01,2,Feb-Oct,4402,0,4402,4062,277898,266251,11647,117313,,262.2,2218,0.524,0.195,0.0,0.5,43513,1.0,0.187,
+DE,Delaware,202403,2024-03-01,3,Feb-Oct,5126,0,5126,4410,274751,263207,11544,117101,,259.2,1993,0.722,0.149,0.0,0.39,42989,1.0,0.213,
+DE,Delaware,202404,2024-04-01,4,Feb-Oct,4994,0,4994,4770,270248,258864,11384,116301,,255.0,1868,0.749,0.155,0.0,0.37,43380,1.0,0.185,
+DE,Delaware,202405,2024-05-01,5,Feb-Oct,4918,0,4918,4511,265507,254217,11290,115289,,250.5,1795,0.757,0.175,0.0,0.36,30632,1.0,0.202,
+DE,Delaware,202406,2024-06-01,6,Feb-Oct,4651,0,4651,4758,252239,240829,11410,110883,,238.0,1699,0.753,0.158,0.0,0.37,31477,1.0,0.226,
+DE,Delaware,202407,2024-07-01,7,Feb-Oct,5272,0,5272,5197,250910,239348,11562,110399,140511,236.7,1929,0.751,0.157,0.0,0.37,35905,1.0,0.229,
+DE,Delaware,202408,2024-08-01,8,Feb-Oct,5077,0,5077,4922,251307,239770,11537,110804,140503,237.1,2109,0.746,0.173,0.0,0.42,23151,1.0,0.174,
+DE,Delaware,202409,2024-09-01,9,Feb-Oct,4979,0,4979,5071,251745,240276,11469,110977,140768,237.5,2147,0.731,0.158,0.0,0.43,23703,1.0,0.194,
+DE,Delaware,202410,2024-10-01,10,Feb-Oct,5298,0,5298,5191,250651,238843,11808,110990,139661,236.5,2155,0.721,0.179,0.0,0.41,24501,1.0,0.196,
+DE,Delaware,202411,2024-11-01,11,Nov-Jan,10200,0,10200,5624,249009,236760,12249,110198,138811,234.9,1557,0.737,0.17,0.0,0.15,17478,1.0,0.184,
+DE,Delaware,202412,2024-12-01,12,Nov-Jan,12234,0,12234,4835,249368,236840,12528,110344,139024,235.3,1669,0.636,0.194,0.0,0.14,23577,1.0,0.274,
+DE,Delaware,202501,2025-01-01,1,Nov-Jan,8356,0,8356,4853,247850,235074,12776,110002,137848,233.8,2219,0.667,0.236,0.0,0.27,31323,1.0,0.314,
+DE,Delaware,202502,2025-02-01,2,Feb-Oct,5277,0,5277,4547,247850,234793,13057,109994,137856,233.8,1730,0.513,0.394,0.0,0.33,24939,1.0,0.251,
+DE,Delaware,202503,2025-03-01,3,Feb-Oct,4979,0,4979,4911,247380,234184,13196,109611,137769,233.4,1763,0.566,0.339,0.0,0.35,22681,1.0,0.223,
+DE,Delaware,202504,2025-04-01,4,Feb-Oct,4632,0,4632,5088,246306,232967,13339,108795,137511,232.4,915,0.286,0.55,0.0,0.2,23782,2.0,0.248,
+DE,Delaware,202505,2025-05-01,5,Feb-Oct,4524,0,4524,5630,245472,232080,13392,108660,136812,231.6,1591,0.656,0.2,0.0,0.35,23363,2.0,0.231,
+DE,Delaware,202506,2025-06-01,6,Feb-Oct,4257,0,4257,5161,244962,231565,13397,108326,136636,231.1,1466,0.743,0.17,0.0,0.34,29607,2.0,0.301,
+DE,Delaware,202507,2025-07-01,7,Feb-Oct,3986,0,3986,4903,244501,231021,13480,108170,136331,230.7,1390,0.755,0.158,0.0,0.35,32096,2.0,0.319,
+DE,Delaware,202508,2025-08-01,8,Feb-Oct,3879,0,3879,4909,244057,230525,13532,107955,136102,230.3,1492,0.796,0.145,0.0,0.38,19532,2.0,0.259,
+DE,Delaware,202509,2025-09-01,9,Feb-Oct,4068,0,4068,5155,243805,230166,13639,107967,135838,230.0,1585,0.78,0.158,0.0,0.39,20787,2.0,0.272,
+DE,Delaware,202510,2025-10-01,10,Feb-Oct,4054,0,4054,5200,242745,228908,13837,107720,135025,229.0,1565,0.757,0.153,0.0,0.39,18459,2.0,0.226,
+DE,Delaware,202511,2025-11-01,11,Nov-Jan,6444,0,6444,4754,241168,227234,13934,107084,134084,227.5,1197,0.769,0.173,0.0,0.19,13820,2.0,0.189,
+DE,Delaware,202512,2025-12-01,12,Nov-Jan,7925,0,7925,4498,240456,226467,13989,106707,133749,226.9,1416,0.729,0.145,0.0,0.18,23431,2.0,0.207,
+DE,Delaware,202601,2026-01-01,1,Nov-Jan,5569,0,5569,4360,239213,225267,13946,106101,133112,225.7,1640,0.548,0.18,0.0,0.29,29446,2.0,0.312,
+DE,Delaware,202602,2026-02-01,2,Feb-Oct,3924,0,3924,4206,238342,224335,14007,105642,132700,224.9,1352,0.536,0.343,0.0,0.34,27851,2.0,0.312,
+DE,Delaware,202603,2026-03-01,3,Feb-Oct,4467,0,4467,4565,238110,224211,13899,105358,132752,224.6,1588,0.609,0.234,0.0,0.36,27683,2.0,0.327,
+DE,Delaware,202604,2026-04-01,4,Feb-Oct,4148,0,4148,5006,236771,222987,13784,104633,132138,223.4,1259,0.696,0.168,0.0,0.3,22100,2.0,0.277,
+DE,Delaware,202605,2026-05-01,5,Feb-Oct,3869,0,3869,4971,235322,221563,13759,104153,131169,222.0,1251,0.721,0.177,0.0,0.32,14541,2.0,0.224,
+DE,Delaware,202606,2026-06-01,6,Feb-Oct,4065,0,4065,4983,234783,221175,13608,103908,130875,221.5,1300,0.763,0.134,0.0,0.32,31827,9.0,0.388,
+DE,Delaware,202607,2026-07-01,7,Feb-Oct,4286,0,4286,4765,234077,220592,13485,103794,130283,220.8,1353,0.687,0.197,0.0,0.32,39979,10.0,0.484,
+MD,Maryland,202301,2023-01-01,1,Nov-Jan,4824,84025,88849,39319,1694894,1529076,165818,731447,,270.5,68399,1.0,0.0,0.0,14.18,,,,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202302,2023-02-01,2,Feb-Oct,3799,68328,72127,53750,1700615,1534299,166316,733160,,271.4,78873,1.0,0.0,0.0,20.76,,,,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202303,2023-03-01,3,Feb-Oct,4311,77202,81513,44443,1708368,1541682,166686,735548,,272.7,59182,1.0,0.0,0.0,13.73,46658,1.0,0.062,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202304,2023-04-01,4,Feb-Oct,3484,71823,75307,53681,1714118,1547213,166905,737212,,273.6,71257,1.0,0.0,0.0,20.45,40210,1.0,0.039,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202305,2023-05-01,5,Feb-Oct,3906,87021,90927,63897,1720320,1553328,166992,738882,,274.6,131085,1.0,0.0,0.0,33.56,50488,1.0,0.067,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202306,2023-06-01,6,Feb-Oct,4492,93079,97571,64172,1710790,1545094,165696,734373,,273.1,107166,0.999,0.0,0.0,23.86,56377,2.0,0.069,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202307,2023-07-01,7,Feb-Oct,4420,102508,106928,71500,1697247,1534219,163028,728572,,270.9,112115,0.998,0.0,0.0,25.37,59696,3.0,0.119,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202308,2023-08-01,8,Feb-Oct,5332,116166,121498,82528,1680346,1517416,162930,725520,,268.2,140158,0.994,0.001,0.0,26.29,72748,15.0,0.377,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202309,2023-09-01,9,Feb-Oct,4963,115661,120624,73803,1675210,1511384,163826,725497,,267.4,153090,0.997,0.001,0.0,30.85,54063,10.0,0.256,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202310,2023-10-01,10,Feb-Oct,5983,138183,144166,70555,1676985,1511687,165298,728691,,267.7,111974,0.997,0.001,0.0,18.72,60113,4.0,0.113,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202311,2023-11-01,11,Nov-Jan,5810,123685,129495,84557,1680374,1520083,160291,728906,,268.2,155983,0.998,0.0,0.0,26.85,54980,1.0,0.041,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202312,2023-12-01,12,Nov-Jan,5290,150231,155521,117471,1655673,1492813,162860,723990,,264.3,194475,0.998,0.0,0.0,36.76,67101,2.0,0.072,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202401,2024-01-01,1,Nov-Jan,6971,120286,127257,98036,1624977,1463108,161869,715252,,259.4,166777,0.995,0.001,0.0,23.92,85079,6.0,0.164,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202402,2024-02-01,2,Feb-Oct,7575,101547,109122,77814,1619895,1449595,170300,716262,,258.5,115057,0.994,0.001,0.0,15.19,59701,2.0,0.061,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202403,2024-03-01,3,Feb-Oct,6656,99411,106067,74645,1621050,1446533,174517,719252,,258.7,111856,0.997,0.001,0.0,16.81,54052,1.0,0.048,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202404,2024-04-01,4,Feb-Oct,6684,94019,100703,76822,1618864,1440297,178567,720918,,258.4,115381,0.998,0.0,0.0,17.26,52097,1.0,0.057,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202405,2024-05-01,5,Feb-Oct,6409,102013,108422,75159,1611551,1430086,181465,720262,,257.2,113218,0.998,0.0,0.0,17.67,50290,2.0,0.064,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202406,2024-06-01,6,Feb-Oct,6013,102786,108799,72663,1597426,1412262,185164,717723,,255.0,109731,0.999,0.0,0.0,18.25,45592,2.0,0.061,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202407,2024-07-01,7,Feb-Oct,7361,121098,128459,91178,1576007,1386286,189721,703971,872036,251.5,155319,0.997,0.0,0.0,21.1,60467,2.0,0.076,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202408,2024-08-01,8,Feb-Oct,7459,188278,195737,93481,1560517,1367750,192767,700907,859610,249.1,141305,0.997,0.0,0.0,18.94,59735,4.0,0.122,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202409,2024-09-01,9,Feb-Oct,6330,116944,123274,88339,1549742,1353587,196155,700391,849351,247.4,132350,0.998,0.0,0.0,20.91,55668,11.0,0.267,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202410,2024-10-01,10,Feb-Oct,8352,136625,144977,99945,1532900,1333688,199212,696747,836153,244.7,149035,0.998,0.0,0.0,17.84,64550,6.0,0.173,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202411,2024-11-01,11,Nov-Jan,6814,143250,150064,108042,1520691,1320230,200461,695295,825396,242.7,194531,0.986,0.001,0.0,28.55,66536,11.0,0.253,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202412,2024-12-01,12,Nov-Jan,6985,173897,180882,152847,1489846,1291976,197870,685960,803886,237.8,250421,0.992,0.0,0.0,35.85,87478,16.0,0.309,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202501,2025-01-01,1,Nov-Jan,6727,137913,144640,120936,1477244,1277393,199851,684151,793093,235.8,199110,0.991,0.0,0.0,29.6,97729,19.0,0.342,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202502,2025-02-01,2,Feb-Oct,6238,113614,119852,101230,1460943,1258976,201967,682159,778784,233.2,142709,0.994,0.0,0.0,22.88,66948,13.0,0.275,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202503,2025-03-01,3,Feb-Oct,7117,118074,125191,99445,1453118,1248720,204398,682942,770176,231.9,149913,0.984,0.0,0.0,21.06,68636,9.0,0.208,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202504,2025-04-01,4,Feb-Oct,6559,116965,123524,95963,1444536,1238876,205660,683578,760958,230.6,143618,0.986,0.0,0.0,21.9,65686,3.0,0.075,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202505,2025-05-01,5,Feb-Oct,6425,119953,126378,92072,1434297,1228521,205776,682133,752164,228.9,137535,0.998,0.0,0.0,21.41,60811,1.0,0.033,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202506,2025-06-01,6,Feb-Oct,6336,124264,130600,89080,1433995,1228932,205063,681758,752237,228.9,133959,0.999,0.0,0.0,21.14,57658,2.0,0.044,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202507,2025-07-01,7,Feb-Oct,11142,145910,157052,110392,1424578,1221209,203369,679068,745510,227.4,157628,0.998,0.0,0.0,14.15,68351,2.0,0.076,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202508,2025-08-01,8,Feb-Oct,10164,137810,147974,102375,1421219,1219178,202041,678222,742997,226.8,147835,0.998,0.0,0.0,14.54,62540,2.0,0.05,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202509,2025-09-01,9,Feb-Oct,10865,146871,157736,108242,1419315,1218641,200674,677589,741726,226.5,154996,0.999,0.0,0.0,14.27,65196,3.0,0.09,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202510,2025-10-01,10,Feb-Oct,10499,147380,157879,106593,1410807,1212370,198437,674948,735859,225.2,153380,0.998,0.0,0.0,14.61,65506,2.0,0.05,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202511,2025-11-01,11,Nov-Jan,8892,158626,167518,117623,1407895,1209670,198225,673736,734159,224.7,211295,0.992,0.0,0.0,23.76,63310,4.0,0.098,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202512,2025-12-01,12,Nov-Jan,10982,160434,171416,130102,1406894,1208676,198218,672924,733970,224.6,231334,0.992,0.0,0.0,21.06,75954,3.0,0.084,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202601,2026-01-01,1,Nov-Jan,11614,13010,24624,118673,1401306,1204208,197098,669982,731324,223.7,193905,0.99,0.0,0.0,16.7,78159,4.0,0.095,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202602,2026-02-01,2,Feb-Oct,10400,7603,18003,94342,1399359,1202579,196780,669780,729579,223.3,135091,0.995,0.001,0.0,12.99,61647,2.0,0.047,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202603,2026-03-01,3,Feb-Oct,11641,9118,20759,103925,1399246,1202991,196255,669691,729555,223.3,149120,0.992,0.001,0.0,12.81,69057,2.0,0.046,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202604,2026-04-01,4,Feb-Oct,11463,8608,20071,99794,1391858,1194956,196902,667493,724365,222.2,142836,0.992,0.0,0.0,12.46,62253,4.0,0.108,determinations: Includes Renewals and/or Redeterminations
+MD,Maryland,202605,2026-05-01,5,Feb-Oct,10686,7820,18506,19571,1393586,1195441,198145,669122,724464,222.4,166565,0.968,0.014,0.0,15.59,61489,4.0,0.113,determinations: Includes Renewals and/or Redeterminations | sbm_applications: Includes Renewals and/or Redeterminations | call_center: Does not include all calls received by call centers; Does not include all calls received after business hours; Includes calls for other benefit programs; Includes state-based marketplace (SBM) data
+MD,Maryland,202606,2026-06-01,6,Feb-Oct,11957,8166,20123,20073,1394806,1195440,199366,669056,725750,222.6,20597,0.938,0.019,0.0,1.72,65160,4.0,0.112,determinations: Includes Renewals and/or Redeterminations | sbm_applications: Includes Renewals and/or Redeterminations | call_center: Does not include all calls received by call centers; Does not include all calls received after business hours; Includes calls for other benefit programs; Includes state-based marketplace (SBM) data
+MD,Maryland,202607,2026-07-01,7,Feb-Oct,12617,8474,21091,21165,1394108,1193523,200585,668262,725846,222.5,13439,0.919,0.003,0.0,1.07,65900,4.0,0.106,determinations: Includes Renewals and/or Redeterminations | sbm_applications: Includes Renewals and/or Redeterminations | call_center: Does not include all calls received by call centers; Does not include all calls received after business hours; Includes calls for other benefit programs; Includes state-based marketplace (SBM) data
+NJ,New Jersey,202301,2023-01-01,1,Nov-Jan,18964,19816,38780,20360,2222936,1955692,267244,964398,,232.8,32515,0.426,0.093,0.014,1.71,,,,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202302,2023-02-01,2,Feb-Oct,10479,17046,27525,20236,2250298,1981801,268497,969842,,235.7,30645,0.512,0.086,0.014,2.92,,,,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202303,2023-03-01,3,Feb-Oct,21621,5911,27532,25501,2239745,1970497,269248,967165,,234.6,36279,0.469,0.079,0.015,1.68,78853,1.0,0.028,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202304,2023-04-01,4,Feb-Oct,17412,4537,21949,21282,2252687,1981656,271031,972468,,235.9,29665,0.527,0.091,0.019,1.7,65587,1.0,0.029,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202305,2023-05-01,5,Feb-Oct,19730,4355,24085,21700,2259458,1987920,271538,972732,,236.6,30264,0.525,0.099,0.022,1.53,77189,1.0,0.031,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202306,2023-06-01,6,Feb-Oct,17544,4212,21756,19649,2268064,1996107,271957,975509,,237.5,28156,0.471,0.118,0.026,1.6,76783,2.0,0.071,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202307,2023-07-01,7,Feb-Oct,18337,4112,22449,19123,2272885,2000724,272161,976896,,238.0,27051,0.496,0.13,0.04,1.48,109732,2.0,0.188,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202308,2023-08-01,8,Feb-Oct,23646,5011,28657,20069,2244831,1974352,270479,963036,,235.1,27777,0.42,0.183,0.048,1.17,137995,2.0,0.288,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202309,2023-09-01,9,Feb-Oct,27363,4372,31735,19224,2193051,1927640,265411,944451,,229.7,23864,0.412,0.29,0.096,0.87,126141,2.0,0.102,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202310,2023-10-01,10,Feb-Oct,29875,4884,34759,27163,2150392,1889839,260553,928795,,225.2,30926,0.317,0.411,0.295,1.04,168417,3.0,0.336,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application | processing_time: Incorrectly includes reinstatements
+NJ,New Jersey,202311,2023-11-01,11,Nov-Jan,26016,16005,42021,29370,2103079,1847295,255784,909763,,220.3,38579,0.286,0.353,0.091,1.48,151287,4.0,0.222,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202312,2023-12-01,12,Nov-Jan,21386,19193,40579,29025,2060041,1807082,252959,893556,,215.8,37404,0.408,0.297,0.107,1.75,161945,4.0,0.222,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202401,2024-01-01,1,Nov-Jan,31886,22930,54816,30550,2030400,1778415,251985,884836,,212.6,40510,0.402,0.358,0.247,1.27,224996,3.0,0.152,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application | processing_time: Incorrectly includes reinstatements
+NJ,New Jersey,202402,2024-02-01,2,Feb-Oct,36285,9673,45958,34988,1997790,1748215,249575,873710,,209.2,42165,0.359,0.348,0.24,1.16,212256,3.0,0.106,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application | processing_time: Incorrectly includes reinstatements
+NJ,New Jersey,202403,2024-03-01,3,Feb-Oct,35897,5841,41738,36028,1966921,1717076,249845,865743,,206.0,35622,0.289,0.468,0.348,0.99,198620,3.0,0.054,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202404,2024-04-01,4,Feb-Oct,39313,6997,46310,39030,1935807,1685053,250754,860029,,202.7,50089,0.348,0.376,0.282,1.27,202763,3.0,0.035,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202405,2024-05-01,5,Feb-Oct,37948,6561,44509,34708,1896663,1646768,249895,848235,,198.6,41007,0.331,0.407,0.298,1.08,205253,5.0,0.026,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202406,2024-06-01,6,Feb-Oct,33987,5564,39551,32493,1853062,1605581,247481,835490,,194.1,38762,0.328,0.415,0.299,1.14,189272,3.0,0.032,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202407,2024-07-01,7,Feb-Oct,42353,6533,48886,42063,1809109,1565180,243929,817248,991861,189.5,53337,0.316,0.443,0.313,1.26,217180,4.0,0.035,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202408,2024-08-01,8,Feb-Oct,39263,6404,45667,51605,1781178,1537064,244114,807250,973928,186.5,61199,0.381,0.391,0.225,1.56,201072,4.0,0.046,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202409,2024-09-01,9,Feb-Oct,38039,6723,44762,46758,1783620,1537308,246312,810866,972754,186.8,53603,0.339,0.301,0.145,1.41,204823,4.0,0.095,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202410,2024-10-01,10,Feb-Oct,40788,6268,47056,51160,1786492,1538437,248055,813548,972944,187.1,58212,0.386,0.273,0.17,1.43,214075,4.0,0.105,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202411,2024-11-01,11,Nov-Jan,27110,19598,46708,44577,1790543,1540209,250334,816689,973854,187.5,53735,0.456,0.281,0.191,1.98,163093,5.0,0.084,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202412,2024-12-01,12,Nov-Jan,25102,23624,48726,40036,1796634,1543150,253484,820828,975806,188.2,47573,0.358,0.321,0.185,1.9,150244,4.0,0.032,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202501,2025-01-01,1,Nov-Jan,32653,24532,57185,49487,1796993,1542980,254013,822629,974364,188.2,50699,0.233,0.303,0.179,1.55,176885,4.0,0.019,determinations: Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,New Jersey,202502,2025-02-01,2,Feb-Oct,29544,11193,40737,46534,1802826,1546343,256483,827000,975826,188.8,50670,0.293,0.195,0.121,1.72,144231,4.0,0.007,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202503,2025-03-01,3,Feb-Oct,30799,6811,37610,47061,1810539,1551755,258784,832124,978415,189.6,46586,0.392,0.225,0.131,1.51,143989,4.0,0.007,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202504,2025-04-01,4,Feb-Oct,27997,6585,34582,39416,1812275,1551352,260923,834906,977369,189.8,44258,0.481,0.18,0.095,1.58,132232,4.0,0.004,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202505,2025-05-01,5,Feb-Oct,28783,6516,35299,33794,1808396,1547512,260884,833358,975038,189.4,37055,0.538,0.185,0.097,1.29,117826,4.0,0.007,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202506,2025-06-01,6,Feb-Oct,21162,5975,27137,26540,1785639,1525454,260185,824916,960723,187.0,33098,0.505,0.181,0.089,1.56,110920,4.0,0.006,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202507,2025-07-01,7,Feb-Oct,33484,6133,39617,22334,1769135,1509832,259303,817576,951559,185.3,22634,0.377,0.274,0.135,0.68,114092,4.0,0.007,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202508,2025-08-01,8,Feb-Oct,27455,5797,33252,23357,1767650,1507519,260131,816646,951004,185.1,24416,0.413,0.25,0.131,0.89,113645,4.0,0.007,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202509,2025-09-01,9,Feb-Oct,19677,6097,25774,26102,1772830,1511726,261104,818929,953901,185.7,28870,0.391,0.296,0.145,1.47,119298,4.0,0.009,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202510,2025-10-01,10,Feb-Oct,25313,5771,31084,27156,1772553,1511559,260994,819559,952994,185.6,28043,0.352,0.33,0.177,1.11,122052,4.0,0.016,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202511,2025-11-01,11,Nov-Jan,3604,24440,28044,25048,1775442,1514284,261158,821213,954229,185.9,27129,0.314,0.296,0.156,7.53,109380,3.0,0.029,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202512,2025-12-01,12,Nov-Jan,5247,27693,32940,28835,1767641,1507882,259759,816670,950971,185.1,29942,0.353,0.317,0.18,5.71,143208,4.0,0.095,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202601,2026-01-01,1,Nov-Jan,15885,20371,36256,32241,1765579,1507153,258426,814000,951579,184.9,30935,0.432,0.265,0.12,1.95,179183,4.0,0.319,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202602,2026-02-01,2,Feb-Oct,19991,10023,30014,25648,1768430,1509987,258443,814377,954053,185.2,26472,0.431,0.259,0.127,1.32,151472,4.0,0.232,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202603,2026-03-01,3,Feb-Oct,27014,6674,33688,34900,1774835,1512942,261893,818524,956311,185.9,31803,0.459,0.237,0.111,1.18,155994,4.0,0.068,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202604,2026-04-01,4,Feb-Oct,26416,6530,32946,27377,1778613,1513555,265058,821658,956955,186.3,30179,0.492,0.203,0.092,1.14,152812,3.0,0.013,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202605,2026-05-01,5,Feb-Oct,23181,5948,29129,25206,1771182,1505015,266167,819159,952023,185.5,29710,0.494,0.179,0.063,1.28,140274,3.0,0.029,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202606,2026-06-01,6,Feb-Oct,25878,5498,31376,21816,1764209,1499217,264992,816221,947988,184.8,33260,0.571,0.137,0.045,1.29,153873,3.0,0.03,determinations: Does Not Include All Medicaid Determinations Made At Application
+NJ,New Jersey,202607,2026-07-01,7,Feb-Oct,28065,5103,33168,28151,1756732,1492898,263834,812794,943938,184.0,34238,0.556,0.136,0.05,1.22,150240,3.0,0.009,determinations: Does Not Include All Medicaid Determinations Made At Application
+PA,Pennsylvania,202301,2023-01-01,1,Nov-Jan,81907,10239,92146,74011,3695842,3441065,254777,1581355,,283.0,75668,0.428,0.134,0.056,0.92,,,,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations
+PA,Pennsylvania,202302,2023-02-01,2,Feb-Oct,66940,5189,72129,66388,3711321,3458336,252985,1585127,,284.2,66293,0.411,0.131,0.061,0.99,,,,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations
+PA,Pennsylvania,202303,2023-03-01,3,Feb-Oct,78749,4489,83238,69724,3730393,3479427,250966,1587964,,285.6,67343,0.488,0.07,0.029,0.86,319448,4.0,0.05,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations
+PA,Pennsylvania,202304,2023-04-01,4,Feb-Oct,72668,4298,76966,36937,3741046,3490269,250777,1590469,,286.5,52144,0.507,0.049,0.007,0.72,278042,5.0,0.072,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations
+PA,Pennsylvania,202305,2023-05-01,5,Feb-Oct,80919,4505,85424,93432,3735737,3487594,248143,1585122,,286.1,64408,0.471,0.064,0.007,0.8,310293,6.0,0.115,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations
+PA,Pennsylvania,202306,2023-06-01,6,Feb-Oct,85098,4774,89872,78277,3694128,3439685,254443,1574902,,282.9,63358,0.512,0.066,0.012,0.74,320554,8.0,0.14,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations
+PA,Pennsylvania,202307,2023-07-01,7,Feb-Oct,88876,4869,93745,82373,3644466,3388164,256302,1564230,,279.1,63398,0.515,0.07,0.012,0.71,356931,15.0,0.252,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations
+PA,Pennsylvania,202308,2023-08-01,8,Feb-Oct,106610,5627,112237,100239,3598200,3336669,261531,1551020,,275.5,81860,0.498,0.063,0.013,0.77,391061,13.0,0.214,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations
+PA,Pennsylvania,202309,2023-09-01,9,Feb-Oct,100913,5802,106715,87624,3527282,3264766,262516,1529703,,270.1,75890,0.482,0.058,0.012,0.75,344836,14.0,0.22,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations
+PA,Pennsylvania,202310,2023-10-01,10,Feb-Oct,107132,6069,113201,115682,3480589,3207239,273350,1522393,,266.5,87618,0.442,0.08,0.011,0.82,370443,15.0,0.227,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202311,2023-11-01,11,Nov-Jan,119561,37931,157492,108836,3443182,3157738,285444,1520028,,263.7,89476,0.47,0.069,0.008,0.75,348520,19.0,0.277,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202312,2023-12-01,12,Nov-Jan,96095,17867,113962,109952,3392187,3102062,290125,1506074,,259.7,102775,0.377,0.099,0.007,1.07,318027,20.0,0.276,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202401,2024-01-01,1,Nov-Jan,112734,13171,125905,112818,3361187,3065228,295959,1504843,,257.4,99940,0.413,0.164,0.046,0.89,396567,23.0,0.307,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202402,2024-02-01,2,Feb-Oct,100760,5594,106354,109437,3336943,3038372,298571,1505740,,255.5,94424,0.4,0.125,0.047,0.94,340216,19.0,0.272,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202403,2024-03-01,3,Feb-Oct,102351,5593,107944,107808,3284345,2987158,297187,1496359,,251.5,90648,0.449,0.097,0.033,0.89,303443,10.0,0.171,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202404,2024-04-01,4,Feb-Oct,102318,5911,108229,106663,3213310,2917052,296258,1480481,,246.1,89356,0.46,0.07,0.009,0.87,306674,8.0,0.146,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202405,2024-05-01,5,Feb-Oct,98442,5382,103824,99405,3147630,2861048,286582,1458798,,241.0,82669,0.464,0.063,0.005,0.84,265071,5.0,0.081,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202406,2024-06-01,6,Feb-Oct,89319,4690,94009,84661,3110289,2825529,284760,1449330,,238.2,71228,0.475,0.074,0.004,0.8,256856,7.0,0.115,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202407,2024-07-01,7,Feb-Oct,105478,4852,110330,98759,3118882,2833381,285501,1454246,1664636,238.8,84462,0.459,0.079,0.003,0.8,327633,11.0,0.215,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202408,2024-08-01,8,Feb-Oct,102762,5031,107793,106116,3123715,2835343,288372,1458744,1664971,239.2,89044,0.427,0.066,0.004,0.87,313935,19.0,0.305,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202409,2024-09-01,9,Feb-Oct,100689,4827,105516,101078,3116633,2828955,287678,1456160,1660473,238.6,85415,0.421,0.083,0.004,0.85,322775,24.0,0.355,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202410,2024-10-01,10,Feb-Oct,101967,5497,107464,111575,3128952,2839051,289901,1461823,1667129,239.6,92990,0.404,0.077,0.004,0.91,329412,20.0,0.214,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202411,2024-11-01,11,Nov-Jan,95039,26847,121886,83606,3093636,2801579,292057,1456900,1636736,236.9,71847,0.408,0.098,0.006,0.76,302259,22.0,0.215,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202412,2024-12-01,12,Nov-Jan,93532,20649,114181,108210,3089741,2800122,289619,1452435,1637306,236.6,101133,0.288,0.198,0.016,1.08,322588,25.0,0.345,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202501,2025-01-01,1,Nov-Jan,111536,14352,125888,114675,3110325,2814521,295804,1464068,1646257,238.2,101080,0.365,0.193,0.056,0.91,369324,26.0,0.356,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202502,2025-02-01,2,Feb-Oct,90015,5811,95826,112810,3108474,2813682,294792,1463071,1645403,238.0,100640,0.341,0.194,0.08,1.12,264238,29.0,0.359,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202503,2025-03-01,3,Feb-Oct,100851,5715,106566,128363,3101521,2808943,292578,1458736,1642785,237.5,111546,0.427,0.122,0.041,1.11,281989,21.0,0.296,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202504,2025-04-01,4,Feb-Oct,99580,7086,106666,128731,3097376,2807525,289851,1454631,1642745,237.2,109657,0.451,0.071,0.009,1.1,265937,14.0,0.221,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202505,2025-05-01,5,Feb-Oct,91719,5367,97086,113496,3077895,2788645,289250,1447035,1630860,235.7,97828,0.45,0.067,0.007,1.07,258670,17.0,0.242,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202506,2025-06-01,6,Feb-Oct,87960,5067,93027,97663,3053056,2771907,281149,1433250,1619806,233.8,83478,0.433,0.079,0.006,0.95,245660,16.0,0.242,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202507,2025-07-01,7,Feb-Oct,96987,5659,102646,110651,3054730,2774744,279986,1433156,1621574,233.9,95697,0.42,0.067,0.004,0.99,284550,13.0,0.221,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202508,2025-08-01,8,Feb-Oct,94664,5761,100425,102028,3042995,2762788,280207,1429763,1613232,233.0,87779,0.414,0.067,0.002,0.93,317000,15.0,0.29,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202509,2025-09-01,9,Feb-Oct,100758,5572,106330,117794,3037911,2757077,280834,1427517,1610394,232.6,101127,0.379,0.081,0.002,1.0,305613,16.0,0.282,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202510,2025-10-01,10,Feb-Oct,91447,25396,116843,119419,3032947,2750634,282313,1426012,1606935,232.2,103139,0.36,0.084,0.004,1.13,239496,11.0,0.181,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202511,2025-11-01,11,Nov-Jan,80353,72561,152914,96137,3011909,2732233,279676,1415229,1596680,230.6,87580,0.382,0.088,0.005,1.09,184513,6.0,0.099,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202512,2025-12-01,12,Nov-Jan,102465,22675,125140,135085,3005350,2724282,281068,1411573,1593777,230.1,133703,0.267,0.164,0.014,1.3,305706,21.0,0.338,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202601,2026-01-01,1,Nov-Jan,107565,11393,118958,139744,3019296,2735637,283659,1416720,1602576,231.2,133695,0.27,0.281,0.152,1.24,328745,28.0,0.424,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202602,2026-02-01,2,Feb-Oct,95091,6048,101139,114937,3023932,2740718,283214,1418174,1605758,231.6,106979,0.28,0.203,0.072,1.13,284039,24.0,0.355,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202603,2026-03-01,3,Feb-Oct,105490,5614,111104,123148,3010741,2728638,282103,1413812,1596929,230.5,109963,0.281,0.173,0.043,1.04,293743,14.0,0.228,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202604,2026-04-01,4,Feb-Oct,99956,5076,105032,120780,2998119,2718465,279654,1408147,1589972,229.6,105862,0.295,0.138,0.026,1.06,267558,10.0,0.169,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202605,2026-05-01,5,Feb-Oct,91697,4605,96302,108958,2982240,2704176,278064,1401209,1581031,228.4,96458,0.286,0.127,0.019,1.05,254845,13.0,0.225,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202606,2026-06-01,6,Feb-Oct,95603,5363,100966,107426,2969375,2694409,274966,1393589,1575786,227.4,95911,0.317,0.134,0.018,1.0,309640,15.0,0.281,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+PA,Pennsylvania,202607,2026-07-01,7,Feb-Oct,100778,5722,106500,113510,2959063,2683837,275226,1389107,1569956,226.6,100879,0.319,0.103,0.013,1.0,308024,15.0,0.263,determinations: Includes Renewals and/or Redeterminations | processing_time: Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+VA,Virginia,202301,2023-01-01,1,Nov-Jan,19357,0,19357,22717,2019010,1827769,191241,935677,,227.4,39343,0.319,0.495,0.193,2.03,,,,
+VA,Virginia,202302,2023-02-01,2,Feb-Oct,15843,0,15843,17353,2030367,1837662,192705,939285,,228.6,27132,0.31,0.474,0.224,1.71,,,,
+VA,Virginia,202303,2023-03-01,3,Feb-Oct,21905,0,21905,137974,2037888,1844629,193259,940781,,229.5,83378,0.247,0.561,0.278,3.81,45318,1.0,0.013,
+VA,Virginia,202304,2023-04-01,4,Feb-Oct,19977,0,19977,186766,2047457,1853314,194143,943069,,230.6,70286,0.28,0.513,0.239,3.52,48963,1.0,0.005,
+VA,Virginia,202305,2023-05-01,5,Feb-Oct,23285,0,23285,218475,2051719,1857261,194458,943555,,231.0,68609,0.294,0.485,0.224,2.95,66269,0.0,0.011,
+VA,Virginia,202306,2023-06-01,6,Feb-Oct,23789,0,23789,150011,2038126,1843589,194537,936913,,229.5,67388,0.289,0.474,0.207,2.83,69165,1.0,0.034,
+VA,Virginia,202307,2023-07-01,7,Feb-Oct,25884,0,25884,164825,2008101,1816642,191459,920464,,226.1,65989,0.295,0.45,0.195,2.55,69988,1.0,0.089,
+VA,Virginia,202308,2023-08-01,8,Feb-Oct,30970,0,30970,160992,2025909,1831102,194807,930045,,228.1,57163,0.348,0.397,0.179,1.85,78522,1.0,0.06,
+VA,Virginia,202309,2023-09-01,9,Feb-Oct,26965,0,26965,220129,2000709,1806736,193973,916655,,225.3,72831,0.362,0.398,0.19,2.7,71730,1.0,0.079,
+VA,Virginia,202310,2023-10-01,10,Feb-Oct,28640,0,28640,227996,2005449,1808711,196738,921151,,225.8,71833,0.348,0.422,0.192,2.51,74805,1.0,0.016,
+VA,Virginia,202311,2023-11-01,11,Nov-Jan,31065,0,31065,243971,1974249,1778475,195774,908505,,222.3,71041,0.356,0.425,0.197,2.29,80344,1.0,0.027,
+VA,Virginia,202312,2023-12-01,12,Nov-Jan,31530,0,31530,233924,1968664,1770156,198508,907394,,221.7,77365,0.362,0.421,0.19,2.45,78996,1.0,0.016,
+VA,Virginia,202401,2024-01-01,1,Nov-Jan,35564,7626,43190,26475,1969633,1768194,201439,908379,,221.8,82282,0.355,0.431,0.195,2.31,91070,1.0,0.043,
+VA,Virginia,202402,2024-02-01,2,Feb-Oct,30144,3053,33197,25873,1962748,1759075,203673,906389,,221.0,79521,0.353,0.438,0.207,2.64,78778,1.0,0.005,
+VA,Virginia,202403,2024-03-01,3,Feb-Oct,32024,3142,35166,29989,1942304,1737658,204646,900711,,218.7,79497,0.353,0.428,0.209,2.48,81312,1.0,0.012,
+VA,Virginia,202404,2024-04-01,4,Feb-Oct,35024,2805,37829,25039,1885478,1684915,200563,883455,,212.3,76522,0.382,0.399,0.193,2.18,91016,1.0,0.016,
+VA,Virginia,202405,2024-05-01,5,Feb-Oct,33862,2905,36767,29146,1857573,1659038,198535,876235,,209.2,76146,0.392,0.383,0.186,2.25,85359,1.0,0.019,
+VA,Virginia,202406,2024-06-01,6,Feb-Oct,31410,2465,33875,29221,1845447,1646496,198951,873492,,207.8,71495,0.383,0.394,0.185,2.28,72004,1.0,0.021,
+VA,Virginia,202407,2024-07-01,7,Feb-Oct,35443,2838,38281,26105,1840540,1641193,199347,873142,967398,207.3,65001,0.372,0.403,0.195,1.83,79173,1.0,0.013,
+VA,Virginia,202408,2024-08-01,8,Feb-Oct,36839,2815,39654,25529,1836848,1638680,198168,872866,963982,206.8,51309,0.448,0.339,0.176,1.39,83080,1.0,0.019,
+VA,Virginia,202409,2024-09-01,9,Feb-Oct,33487,2861,36348,32538,1831581,1633541,198040,871548,960033,206.3,54900,0.438,0.356,0.18,1.64,78720,1.0,0.039,
+VA,Virginia,202410,2024-10-01,10,Feb-Oct,35209,2697,37906,29336,1822031,1623895,198136,867264,954767,205.2,65045,0.368,0.426,0.211,1.85,86590,1.0,0.018,
+VA,Virginia,202411,2024-11-01,11,Nov-Jan,33866,7777,41643,28138,1815800,1616746,199054,864568,951232,204.5,79726,0.364,0.414,0.203,2.35,70729,1.0,0.026,
+VA,Virginia,202412,2024-12-01,12,Nov-Jan,33648,8976,42624,30481,1809945,1609622,200323,861678,948267,203.8,82704,0.384,0.411,0.205,2.46,80411,1.0,0.027,
+VA,Virginia,202501,2025-01-01,1,Nov-Jan,33927,6842,40769,30791,1807197,1605665,201532,860396,946801,203.5,65415,0.404,0.409,0.209,1.93,92456,1.0,0.05,
+VA,Virginia,202502,2025-02-01,2,Feb-Oct,31572,3054,34626,31190,1799885,1597298,202587,857710,942175,202.7,74157,0.43,0.381,0.199,2.35,79296,1.0,0.018,
+VA,Virginia,202503,2025-03-01,3,Feb-Oct,31832,2926,34758,29211,1793436,1590758,202678,854924,938512,202.0,59147,0.389,0.407,0.199,1.86,81553,1.0,0.011,
+VA,Virginia,202504,2025-04-01,4,Feb-Oct,34384,3012,37396,26280,1780997,1579352,201645,849225,931772,200.6,69581,0.439,0.36,0.184,2.02,82820,1.0,0.011,
+VA,Virginia,202505,2025-05-01,5,Feb-Oct,32129,3140,35269,29367,1754761,1555890,198871,837984,916777,197.6,58743,0.411,0.375,0.183,1.83,78687,1.0,0.018,
+VA,Virginia,202506,2025-06-01,6,Feb-Oct,30108,2869,32977,28094,1737098,1539273,197825,830668,906430,195.6,56814,0.401,0.381,0.182,1.89,63926,1.0,0.005,
+VA,Virginia,202507,2025-07-01,7,Feb-Oct,32280,2870,35150,26265,1723777,1526616,197161,825028,898749,194.1,54892,0.402,0.376,0.178,1.7,75111,1.0,0.008,
+VA,Virginia,202508,2025-08-01,8,Feb-Oct,31749,3086,34835,25241,1713390,1517188,196202,820129,893261,192.9,55888,0.396,0.381,0.177,1.76,62978,1.0,0.004,
+VA,Virginia,202509,2025-09-01,9,Feb-Oct,32566,3267,35833,26948,1707737,1512223,195514,816462,891275,192.3,57666,0.397,0.39,0.178,1.77,70690,1.0,0.011,
+VA,Virginia,202510,2025-10-01,10,Feb-Oct,31126,3114,34240,26765,1698230,1503428,194802,811706,886524,191.2,56374,0.396,0.399,0.177,1.81,69867,1.0,0.013,
+VA,Virginia,202511,2025-11-01,11,Nov-Jan,31739,12598,44337,26824,1698956,1503054,195902,811411,887545,191.3,59248,0.414,0.399,0.177,1.87,54248,1.0,0.014,
+VA,Virginia,202512,2025-12-01,12,Nov-Jan,34281,10016,44297,26360,1690652,1495172,195480,807334,883318,190.4,63601,0.421,0.409,0.181,1.86,66784,0.0,0.015,
+VA,Virginia,202601,2026-01-01,1,Nov-Jan,36370,7534,43904,30019,1686188,1491459,194729,805312,880876,189.9,65626,0.422,0.404,0.186,1.8,72225,0.0,0.056,
+VA,Virginia,202602,2026-02-01,2,Feb-Oct,31961,3310,35271,29023,1676952,1483790,193162,801651,875301,188.8,62692,0.393,0.426,0.197,1.96,72880,1.0,0.07,
+VA,Virginia,202603,2026-03-01,3,Feb-Oct,34491,3269,37760,25648,1672837,1480074,192763,800115,872722,188.4,59766,0.396,0.413,0.191,1.73,77395,0.0,0.015,
+VA,Virginia,202604,2026-04-01,4,Feb-Oct,33632,4345,37977,25829,1667230,1476110,191120,796771,870459,187.7,59994,0.403,0.404,0.18,1.78,75095,0.0,0.029,
+VA,Virginia,202605,2026-05-01,5,Feb-Oct,31738,3859,35597,29756,1657674,1468345,189329,791780,865894,186.7,59384,0.409,0.396,0.176,1.87,66461,1.0,0.012,
+VA,Virginia,202606,2026-06-01,6,Feb-Oct,33661,2709,36370,26823,1648992,1460883,188109,787624,861368,185.7,54805,0.412,0.394,0.183,1.63,74844,0.0,0.034,
+VA,Virginia,202607,2026-07-01,7,Feb-Oct,38204,5236,43440,25572,1620737,1435325,185412,774728,846009,182.5,56446,0.405,0.394,0.188,1.48,82311,0.0,0.066,
+WV,West Virginia,202301,2023-01-01,1,Nov-Jan,13796,0,13796,4896,655681,618629,37052,237995,,371.2,7199,0.457,0.225,0.101,0.52,,,,
+WV,West Virginia,202302,2023-02-01,2,Feb-Oct,14594,0,14594,4110,658142,620805,37337,238399,,372.6,6227,0.473,0.176,0.072,0.43,,,,
+WV,West Virginia,202303,2023-03-01,3,Feb-Oct,13214,0,13214,4467,660735,622863,37872,238074,,374.1,6408,0.518,0.15,0.061,0.48,24350,6.0,0.134,
+WV,West Virginia,202304,2023-04-01,4,Feb-Oct,12654,0,12654,4282,662638,628159,34479,238440,,375.2,6468,0.499,0.118,0.034,0.51,19747,5.0,0.088,
+WV,West Virginia,202305,2023-05-01,5,Feb-Oct,15092,0,15092,6884,643762,607908,35854,234046,,364.5,9654,0.477,0.126,0.041,0.64,26470,9.0,0.191,
+WV,West Virginia,202306,2023-06-01,6,Feb-Oct,15021,0,15021,7596,621043,583765,37278,229300,,351.6,9513,0.46,0.145,0.038,0.63,28501,12.0,0.255,
+WV,West Virginia,202307,2023-07-01,7,Feb-Oct,14851,0,14851,8365,607968,569248,38720,227223,,344.2,9927,0.379,0.219,0.071,0.67,30919,12.0,0.256,
+WV,West Virginia,202308,2023-08-01,8,Feb-Oct,18568,0,18568,10538,595625,555232,40393,226923,,337.2,12505,0.366,0.246,0.09,0.67,37539,11.0,0.187,
+WV,West Virginia,202309,2023-09-01,9,Feb-Oct,17634,0,17634,10268,580924,539663,41261,223348,,328.9,11524,0.34,0.296,0.13,0.65,49128,11.0,0.261,
+WV,West Virginia,202310,2023-10-01,10,Feb-Oct,19025,0,19025,11589,569171,528303,40868,222696,,322.3,12124,0.339,0.306,0.148,0.64,32443,13.0,0.229,
+WV,West Virginia,202311,2023-11-01,11,Nov-Jan,16414,0,16414,8859,557594,515901,41693,220317,,315.7,10482,0.376,0.252,0.102,0.64,33438,16.0,0.211,
+WV,West Virginia,202312,2023-12-01,12,Nov-Jan,15521,0,15521,8329,545010,503120,41890,216056,,308.6,9833,0.395,0.234,0.078,0.63,41138,21.0,0.246,
+WV,West Virginia,202401,2024-01-01,1,Nov-Jan,19144,0,19144,10143,538218,495518,42700,215846,,304.7,11754,0.36,0.289,0.118,0.61,35613,21.0,0.282,
+WV,West Virginia,202402,2024-02-01,2,Feb-Oct,19540,0,19540,9914,530984,487736,43248,214732,,300.6,11737,0.369,0.268,0.129,0.6,46226,20.0,0.231,
+WV,West Virginia,202403,2024-03-01,3,Feb-Oct,19344,0,19344,10225,525893,482338,43555,213307,,297.8,11852,0.388,0.255,0.118,0.61,28606,10.0,0.141,
+WV,West Virginia,202404,2024-04-01,4,Feb-Oct,16592,0,16592,8455,523649,481587,42062,212831,,296.5,10369,0.443,0.206,0.084,0.62,27494,10.0,0.117,
+WV,West Virginia,202405,2024-05-01,5,Feb-Oct,16038,0,16038,8282,521797,480113,41684,211643,,295.4,10355,0.445,0.169,0.069,0.65,26584,5.0,0.038,
+WV,West Virginia,202406,2024-06-01,6,Feb-Oct,14771,0,14771,7972,520324,478869,41455,210806,,294.6,9451,0.482,0.152,0.063,0.64,24143,9.0,0.136,
+WV,West Virginia,202407,2024-07-01,7,Feb-Oct,15872,0,15872,8482,520781,479452,41329,210728,310053,294.9,10193,0.51,0.116,0.042,0.64,42980,16.0,0.233,
+WV,West Virginia,202408,2024-08-01,8,Feb-Oct,16723,0,16723,8752,520403,478843,41560,210471,309932,294.7,10408,0.511,0.129,0.038,0.62,28706,11.0,0.159,
+WV,West Virginia,202409,2024-09-01,9,Feb-Oct,15835,0,15835,8205,518920,477191,41729,209737,309183,293.8,9665,0.517,0.136,0.049,0.61,26686,10.0,0.129,
+WV,West Virginia,202410,2024-10-01,10,Feb-Oct,16526,0,16526,8448,516806,475152,41654,208301,308505,292.6,10061,0.549,0.114,0.04,0.61,35302,11.0,0.192,
+WV,West Virginia,202411,2024-11-01,11,Nov-Jan,13338,0,13338,6014,514156,472647,41509,206777,307379,291.1,8010,0.518,0.111,0.033,0.6,28988,10.0,0.182,
+WV,West Virginia,202412,2024-12-01,12,Nov-Jan,16774,0,16774,7406,512968,471636,41332,205483,307485,290.4,9609,0.42,0.189,0.047,0.57,34197,11.0,0.192,
+WV,West Virginia,202501,2025-01-01,1,Nov-Jan,19320,0,19320,8698,512308,471010,41298,205846,306462,290.1,11989,0.423,0.234,0.084,0.62,23496,11.0,0.089,
+WV,West Virginia,202502,2025-02-01,2,Feb-Oct,17282,0,17282,7634,511219,469963,41256,205781,305438,289.5,10333,0.478,0.168,0.083,0.6,20988,11.0,0.115,
+WV,West Virginia,202503,2025-03-01,3,Feb-Oct,18517,0,18517,8628,509613,468941,40672,203943,305670,288.5,10790,0.541,0.105,0.042,0.58,21009,7.0,0.067,
+WV,West Virginia,202504,2025-04-01,4,Feb-Oct,18685,0,18685,8290,503701,463666,40035,201745,301956,285.2,9903,0.588,0.077,0.026,0.53,19105,1.0,0.042,
+WV,West Virginia,202505,2025-05-01,5,Feb-Oct,17253,0,17253,7361,503031,462965,40066,201445,301586,284.8,9209,0.575,0.068,0.019,0.53,18645,4.0,0.012,
+WV,West Virginia,202506,2025-06-01,6,Feb-Oct,16677,0,16677,7274,501577,461629,39948,200531,301046,284.0,8738,0.574,0.065,0.02,0.52,18537,2.0,0.022,
+WV,West Virginia,202507,2025-07-01,7,Feb-Oct,17859,0,17859,7606,501077,461142,39935,200179,300898,283.7,9464,0.536,0.076,0.025,0.53,36946,4.0,0.117,
+WV,West Virginia,202508,2025-08-01,8,Feb-Oct,18770,0,18770,8551,498894,459501,39393,198644,300250,282.5,10219,0.472,0.15,0.035,0.54,30986,4.0,0.07,
+WV,West Virginia,202509,2025-09-01,9,Feb-Oct,19807,0,19807,9325,498188,458947,39241,198029,300159,282.1,10607,0.475,0.196,0.062,0.54,24391,4.0,0.076,
+WV,West Virginia,202510,2025-10-01,10,Feb-Oct,19307,0,19307,8808,497764,458072,39692,197772,299992,281.8,10358,0.508,0.13,0.041,0.54,22038,4.0,0.037,
+WV,West Virginia,202511,2025-11-01,11,Nov-Jan,16064,0,16064,7382,491398,451904,39494,195250,296148,278.2,8827,0.586,0.08,0.024,0.55,19542,4.0,0.03,
+WV,West Virginia,202512,2025-12-01,12,Nov-Jan,17754,0,17754,7892,490156,450475,39681,194725,295431,277.5,10291,0.535,0.074,0.017,0.58,21970,2.0,0.074,
+WV,West Virginia,202601,2026-01-01,1,Nov-Jan,17786,0,17786,7439,488333,448685,39648,194149,294184,276.5,9446,0.466,0.158,0.038,0.53,27489,4.0,0.096,
+WV,West Virginia,202602,2026-02-01,2,Feb-Oct,18567,0,18567,7692,487229,447364,39865,193963,293266,275.9,9624,0.454,0.165,0.051,0.52,28570,4.0,0.114,
+WV,West Virginia,202603,2026-03-01,3,Feb-Oct,20995,0,20995,9491,487896,448142,39754,193025,294871,276.2,11423,0.485,0.159,0.061,0.54,22591,4.0,0.039,
+WV,West Virginia,202604,2026-04-01,4,Feb-Oct,18586,0,18586,8124,487462,448422,39040,192819,294643,276.0,10175,0.546,0.107,0.038,0.55,19031,1.0,0.058,
+WV,West Virginia,202605,2026-05-01,5,Feb-Oct,16341,0,16341,7211,486392,447082,39310,192420,293972,275.4,8642,0.595,0.075,0.024,0.53,18246,1.0,0.031,
+WV,West Virginia,202606,2026-06-01,6,Feb-Oct,17733,0,17733,7517,485007,445428,39579,191731,293276,274.6,9407,0.567,0.085,0.027,0.53,24976,2.0,0.044,
+WV,West Virginia,202607,2026-07-01,7,Feb-Oct,17581,0,17581,7664,484115,444652,39463,191514,292601,274.1,9513,0.521,0.095,0.029,0.54,28151,6.0,0.072,

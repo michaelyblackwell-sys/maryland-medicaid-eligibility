@@ -1,0 +1,8 @@
+state,state_name,enrollment_jul2026,enrollment_pct_change,per_1000_jul2026,child_pct_change,chip_pct_change,share_within_7d,share_over_30d,share_over_45d,processed_per_application,comparability,abandon_rate_12mo,wait_minutes_12mo,abandon_rate_nov_jan,abandon_rate_feb_oct,applications_per_1000_per_month,marketplace_share
+DC,District of Columbia,239844,-0.191,345.8,-0.085,-0.023,0.52,0.315,0.243,1.17,Comparable,0.018,0.2,0.077,0.026,1.43,0.0
+DE,Delaware,234077,-0.237,220.8,-0.169,1.062,0.697,0.184,0.0,0.3,Comparable,0.29,3.3,0.236,0.226,3.89,0.0
+MD,Maryland,1394108,-0.184,222.5,-0.091,0.203,0.99,0.002,0.0,13.06,Not comparable,0.083,3.2,0.162,0.108,3.15,0.42
+NJ,New Jersey,1756732,-0.216,184.0,-0.16,-0.02,0.443,0.239,0.114,1.43,Comparable,0.071,3.6,0.13,0.064,3.32,0.209
+PA,Pennsylvania,2959063,-0.207,226.6,-0.125,0.097,0.316,0.143,0.034,1.08,"Comparable, CMS caveat",0.261,15.7,0.293,0.219,7.93,0.052
+VA,Virginia,1620737,-0.205,182.5,-0.177,-0.041,0.405,0.401,0.183,1.77,Comparable,0.028,0.5,0.03,0.025,4.25,0.1
+WV,West Virginia,484115,-0.267,274.1,-0.196,0.042,0.516,0.125,0.038,0.54,Comparable,0.062,3.3,0.156,0.122,10.36,0.0

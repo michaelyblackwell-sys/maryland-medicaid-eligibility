@@ -1,0 +1,6 @@
+assumption,value,note
+comparable_ratio_max,2.0,Processing-time counts above this multiple of new applications suggest renewals are mixed in; such states are flagged not comparable
+unwinding_baseline_period,202303,Last month before Medicaid unwinding renewals began (April 2023)
+latest_period,202607,Latest month with a final (updated) CMS report as of the November 2026 release
+window_start,202508,First month of the 12-month benchmark window
+app_window_start,202602,First month of the application-volume window (after Maryland's January 2026 marketplace reporting change)

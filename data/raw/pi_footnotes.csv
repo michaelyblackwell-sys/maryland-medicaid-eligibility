@@ -1,0 +1,11 @@
+state,measure,period_from,period_to,footnote
+MD,determinations,202301,202607,Includes Renewals and/or Redeterminations
+PA,determinations,202301,202607,Includes Renewals and/or Redeterminations
+NJ,determinations,202301,202501,Does Not Include All Medicaid Determinations Made At Application; Does Not Include All CHIP Determinations Made At Application
+NJ,determinations,202502,202607,Does Not Include All Medicaid Determinations Made At Application
+NJ,processing_time,202310,202310,Incorrectly includes reinstatements
+NJ,processing_time,202401,202402,Incorrectly includes reinstatements
+PA,processing_time,202301,202309,Incorrectly includes redeterminations
+PA,processing_time,202310,202607,Incorrectly includes redeterminations; Does not include all MAGI determinations on applications
+MD,sbm_applications,202605,202607,Includes Renewals and/or Redeterminations
+MD,call_center,202605,202607,Does not include all calls received by call centers; Does not include all calls received after business hours; Includes calls for other benefit programs; Includes state-based marketplace (SBM) data
