@@ -1,8 +1,12 @@
 # Medicaid applications and enrollment: Maryland vs. its neighbors
 
-How Maryland's Medicaid and CHIP program has done since the end of pandemic-era continuous coverage, compared with Delaware, the District of Columbia, New Jersey, Pennsylvania, Virginia and West Virginia. It looks at who stayed enrolled, how fast applications are decided, whether callers get through, and whether the reported numbers can be trusted for comparisons. Each finding ends in a recommendation a state agency could act on.
+When pandemic coverage rules ended, every state had to decide again who still qualified for Medicaid. I wanted to see how Maryland, my own state, handled it next to Delaware, DC, New Jersey, Pennsylvania, Virginia and West Virginia. On the whole it did better than its neighbors, though I wouldn't say the same for adults.
 
-**Tools:** SQL (SQLite), Python for loading, Power BI for the dashboard.
+I looked at who stayed enrolled, how fast applications are decided, whether callers get through, and whether the numbers each state reports can be trusted for comparisons. For each finding I say what I think a state agency should do about it.
+
+**Tools:** SQL (SQLite), Python for loading, and an interactive web page.
+
+**Live page:** https://michaelyblackwell-sys.github.io/medicaid.html
 
 **Code and data:** https://github.com/michaelyblackwell-sys/maryland-medicaid-eligibility
 
@@ -28,21 +32,15 @@ How Maryland's Medicaid and CHIP program has done since the end of pandemic-era 
 
 ## Recommendations
 
-Each recommendation is tied to one finding above. Query numbers refer to `sql/03_questions.sql` and `results/query_results.txt`.
+These follow the findings above, each with what the data can't tell me. Query numbers refer to `sql/03_questions.sql` and `results/query_results.txt`.
 
-| # | Finding | Recommendation | Limit |
-|---|---|---|---|
-| 1 | Adults fell 16.8% since July 2024, the most of seven states (Q3), while children fell 9.1% since March 2023 (Q2). | Focus renewal work on adults: renew more adults automatically using wage and benefit data the state already holds, send reminders before adult renewal dates, and track how many adults lose coverage for paperwork reasons each month. | CMS doesn't say why adults left. Some may have found job coverage. CMS's renewal outcomes data would show how many were removed for paperwork. |
-| 2 | 13 processing records per application over 12 months; only 2 comparable months (Q4, Q6, Q7). | Report application decisions separately from renewals every month, publish a note on the June 2026 change, and ask CMS to update the footnote. That lets Maryland show its 93% within 7 days next to other states. | Two months is too short to call it a trend. |
-| 3 | Three reporting breaks in six months, footnote unchanged (Q12). | Keep a public change log for every metric sent to CMS: what changed, from which month, and why. | Breaks were found from sudden jumps. A smaller change could go unnoticed. |
-| 4 | Agency applications up 65% from July 2025 (Q13). | Before planning staff for the higher volume, confirm whether more people are applying directly or the count changed, for example applications moved from the marketplace count to the agency count. | The data can't tell a real shift from a counting change. |
-| 5 | Winter abandonment fell from 30% to 9% and waits from 15 to under 4 minutes (Q15). | Write down what changed (staffing, callbacks, scheduling) and repeat it every November to January. Set an alert if abandonment passes 10% in any month. | Calls fell 14%, so part of the gain is lower demand. Maryland's call counts include marketplace and other program calls. |
-| 6 | Virginia 18.3% and DC 24.3% of decisions over 45 days (Q4, Q8). | For those agencies: sort the backlog by age, clear the oldest cases first, and report the over-45-day share monthly with a target. | Each state counts processing slightly differently. Virginia's figures have no CMS footnote. |
-| 7 | 7 of 51 states report more processing records than the data can explain (Q16). | Anyone using CMS data to benchmark states should run a comparability check like this project's before ranking. | The cut-off of 2 records per application is a judgment call, editable in `data/raw/assumptions.csv`. |
-
-## Dashboard
-
-Interactive Power BI report: (link to be added once published). The page plan and build steps are in [docs/dashboard_plan.md](docs/dashboard_plan.md).
+1. **Focus renewal work on adults.** Adult enrollment fell 16.8% since July 2024, the most of the seven (Q3), while children fell only 9.1% since March 2023 (Q2). I would renew more adults automatically using wage and benefit data the state already holds, send reminders before their renewal dates, and track how many lose coverage over paperwork each month. *What I can't tell:* CMS doesn't say why adults left, and some may have found job coverage. Its renewal outcomes data would show how many were removed for paperwork.
+2. **Report application decisions separately from renewals.** Maryland shows 13 processing records per application over 12 months, and only 2 months that can be compared (Q4, Q6, Q7). Splitting them every month, publishing a note on the June 2026 change and asking CMS to update its footnote would let Maryland show its 93% within 7 days next to other states. *What I can't tell:* two months is too short to call it a trend.
+3. **Keep a public change log for every metric sent to CMS.** Maryland's reporting broke three times in six months while the footnote stayed the same (Q12). The log only needs to say what changed, from which month, and why. *What I can't tell:* I found the breaks from sudden jumps, so a smaller change could have slipped past me.
+4. **Check the higher volume before staffing for it.** Applications sent to the agency are up 65% from July 2025 (Q13). Either more people are applying directly or the count changed, for example because applications moved from the marketplace count to the agency's. *What I can't tell:* which of the two it is.
+5. **Write down what fixed the winter call center, and repeat it.** Abandoned calls fell from 30% to 9% and waits from 15 minutes to under 4 (Q15). Whatever changed (staffing, callbacks, scheduling) is worth doing every November to January, with an alert if abandonment passes 10% in any month. *What I can't tell:* how much of the gain is just lower demand, since calls fell 14%. Maryland's counts also include marketplace and other program calls.
+6. **In Virginia and DC, clear the oldest cases first.** 18.3% of Virginia's decisions and 24.3% of DC's took more than 45 days (Q4, Q8). I would sort the backlog by age and report the over-45-day share monthly against a target. *What I can't tell:* how alike the counts are, since each state measures processing slightly differently. Virginia's figures have no CMS footnote.
+7. **Check that states are comparable before ranking them.** 7 of 51 report more processing records than the data can explain (Q16), so anyone benchmarking with CMS data should run a check like the one here first. *What I can't tell:* exactly where the line belongs. My cut-off of 2 records per application is a judgment call, and you can change it in `data/raw/assumptions.csv`.
 
 ## Data sources
 
@@ -67,14 +65,13 @@ Full links, the download date and how every figure was checked are in [docs/sour
 
 ```
 data/raw/        source tables as downloaded, one CSV per source
-data/clean/      tables the dashboard reads
+data/clean/      cleaned tables with the results
 sql/01_schema.sql      tables
 sql/02_views.sql       analysis views (monthly measures, enrollment change, processing, call center, scorecard)
 sql/03_questions.sql   the questions above, one query each
 scripts/build.py       loads the CSVs into SQLite, checks them, runs the SQL, exports data/clean/
 results/query_results.txt   output of every query
 docs/sources.md             source links and verification log
-docs/dashboard_plan.md      Power BI page plan and build steps
 ```
 
 To rebuild: `python3 scripts/build.py > results/query_results.txt` (Python 3 standard library only, nothing to install). The script recreates `medicaid_eligibility.db`, which is left out of the repo because it is rebuilt from the CSVs. The build stops if any data check fails.
