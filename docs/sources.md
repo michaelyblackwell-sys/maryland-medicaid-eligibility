@@ -32,7 +32,6 @@ All data was downloaded on December 23, 2026. Every figure in `data/raw/` came s
    - The all-states file matches the monthly file for the seven states both cover.
 3. **Population (checked December 23, 2026):** all 14 figures (7 states x 2 years) were read from the Census Bureau's own file and checked by eye against the Maryland Department of Planning table. Both sources agree with `data/raw/population.csv` for every figure, so nothing changed.
 
-## Checklist before publishing
-- [ ] Download the full CSV above, filter to the seven states and `final_report = Y`, and spot-check two months against `data/raw/pi_monthly_neighbors.csv` (suggest Maryland December 2025 and Virginia July 2026).
-- [x] Confirm the seven state populations against the Census Bureau's own file (done December 23, 2026, all match).
-- [ ] If CMS has released newer months, either note the release you used or rerun with the new file.
+## What I haven't checked
+- I matched the state totals against CMS (above), but I haven't compared single months against the full CSV download.
+- CMS revises these figures. Everything here uses the November 2026 release, so a newer one may differ slightly.
