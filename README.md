@@ -6,7 +6,7 @@ I looked at who stayed enrolled, how fast applications are decided, whether call
 
 **Tools:** SQL (SQLite), Python for loading, and an interactive web page.
 
-**Live page:** https://michaelyblackwell-sys.github.io/medicaid.html
+**Live page:** https://michaelyblackwell.com/medicaid.html
 
 **Code and data:** https://github.com/michaelyblackwell-sys/maryland-medicaid-eligibility
 
